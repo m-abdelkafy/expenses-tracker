@@ -4,6 +4,7 @@ import { clsx } from 'clsx';
 const navItems = [
   { to: '/', label: 'Dashboard' },
   { to: '/expenses', label: 'Expenses' },
+  { to: '/time-filter', label: 'By Period' },
   { to: '/analytics', label: 'Analytics' },
   { to: '/budgets', label: 'Budgets' },
 ];
